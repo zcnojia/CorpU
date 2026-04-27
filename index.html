@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CorpU</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>CorpU</h1>
+        <p class="tagline">Corporate learning, in your browser.</p>
+      </header>
+
+      <section id="courses" aria-live="polite">
+        <h2>Courses</h2>
+        <ul id="course-list"></ul>
+      </section>
+
+      <section>
+        <h2>Add a course</h2>
+        <form id="course-form">
+          <label>
+            Title
+            <input type="text" name="title" required />
+          </label>
+          <label>
+            Hours
+            <input type="number" name="hours" min="1" value="1" required />
+          </label>
+          <button type="submit">Add</button>
+        </form>
+      </section>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
